@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Node
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Terraform
+infra/.terraform/
+infra/.build/
+*.tfstate
+*.tfstate.backup
+*.tfstate.lock.info
+*.tfvars
+*.tfvars.json
+.terraform.lock.hcl
+tfplan
+
+# AWS
+.aws/
+
+# PDFs (corpus documents — download separately per manifest.csv)
+corpus/*.pdf
+
+# Scores (contain your run data — commit only after final run)
+evaluation/scores_k*.csv
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Extra safety for public repo
+**/.terraform/
+*.tfplan
+terraform.tfstate.d/
+credentials*
