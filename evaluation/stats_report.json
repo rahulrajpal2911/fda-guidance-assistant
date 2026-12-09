@@ -1,0 +1,28 @@
+{
+  "n_pairs": 30,
+  "top_k_a": 3,
+  "top_k_b": 5,
+  "h1_correctness": {
+    "mean_a": 1.3333,
+    "mean_b": 1.4667,
+    "wilcoxon_p": 0.125,
+    "rejected_at_alpha": false
+  },
+  "h2_citation_accuracy": {
+    "prop_a": 0.6,
+    "prop_b": 0.7333,
+    "ci_a_95": [
+      0.406,
+      0.7734
+    ],
+    "ci_b_95": [
+      0.5411,
+      0.8772
+    ],
+    "mcnemar_b": 1,
+    "mcnemar_c": 5,
+    "mcnemar_p": 0.21875,
+    "rejected_at_alpha": false
+  },
+  "holm_alpha": 0.05
+}
